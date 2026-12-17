@@ -194,7 +194,7 @@ repos:
       - id: check-renovate
         language: python
         additional_dependencies:
-          - pyjson5==2.0.1
+          - pyjson5==2.1.0
 
 # rst
   - repo: https://github.com/pre-commit/pygrep-hooks
